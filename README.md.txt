@@ -1,73 +1,75 @@
-# Identify-and-Remove-Suspicious-Browser-Extensions
-Objective:
+╔═══════════════════════════════════════════════════════╗
+║ 🌐💻IDENTIFY AND REMOVE SUSPICIOUS BROWSER EXTENSIONS║
+╚═══════════════════════════════════════════════════════╝
 
-To learn how to identify, review, and remove potentially harmful or unnecessary browser extensions that can affect browser performance and security.
+★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
+                🧭 OBJECTIVE
+★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
 
-Tools Used:
+To learn how to identify, review, and remove potentially harmful or unnecessary 
+browser extensions that can affect browser performance and security.
+
+★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
+                🧰 TOOLS USED
+★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
+
 Google Chrome Browser
 
-Procedure / Steps Followed:
+★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
+                ⚙️ PROCEDURE / STEPS FOLLOWED
+★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
 
-Opened Browser Extension Manager:
+1️⃣  Opened Browser Extension Manager:
+    → Accessed the Extensions page by typing chrome://extensions in the address bar.
 
-Accessed the Extensions page by typing chrome://extensions in the browser address bar.
+2️⃣  Reviewed Installed Extensions:
+    → Observed installed extensions such as Google Docs Offline, FoxyProxy Standard,
+      Adblock Plus, and Grammarly for Chrome.
 
-Reviewed Installed Extensions:
+3️⃣  Checked Permissions and Reviews:
+    → Verified developer details, access permissions, and Chrome Web Store reviews.
 
-Observed the list of installed extensions such as Google Docs Offline, FoxyProxy Standard, Adblock Plus, and Grammarly for Chrome.
+4️⃣  Identified Suspicious Extensions:
+    → Found “FoxyProxy Standard” requesting wide network permissions and mixed reviews.
+      Marked it as suspicious.
 
-Checked Permissions and Reviews:
+5️⃣  Removed Unnecessary or Suspicious Extensions:
+    → Removed FoxyProxy (not required for regular browsing). 
+      Retained trusted ones like Google Docs Offline and Adblock Plus.
 
-Verified developer details and the permissions requested by each extension.
+6️⃣  Restarted Browser and Tested Performance:
+    → Browser speed improved; no unwanted pop-ups or ads detected.
 
-Reviewed user feedback on the Chrome Web Store for authenticity and reliability.
+7️⃣  Researched About Malicious Extensions:
+    → Learned how harmful extensions can steal data, inject ads, or redirect traffic.
 
-Identified Suspicious Extensions:
+8️⃣  Documented Findings:
+    → Listed all extensions, permissions, and actions taken for future awareness.
 
-FoxyProxy requested broad network permissions and was found to have mixed reviews, indicating potential security risks if misconfigured.
+★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
+                📋 LIST OF EXTENSIONS REVIEWED
+★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
 
-Google Docs Offline and Grammarly were verified as safe and legitimate.
+| Extension Name        | Developer          | Status     | Remarks / Action Taken        |
+|------------------------|-------------------|-------------|-------------------------------|
+| Google Docs Offline    | Google LLC        | ✅ Safe     | Verified and retained         |
+| FoxyProxy Standard     | Third-Party       | ⚠️ Suspicious | Removed                      |
+| Adblock Plus           | eyeo GmbH         | ✅ Safe     | Retained                      |
+| Grammarly for Chrome   | Grammarly Inc.    | ✅ Safe     | Retained                      |
 
-Removed Unnecessary or Suspicious Extensions:
+★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
+                🧾 RESULT / OUTCOME
+★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
 
-Uninstalled FoxyProxy as it was not required for daily browsing and posed possible security risks.
+✔ Browser performance improved significantly.  
+✔ No pop-ups or background ads observed.  
+✔ Gained awareness on verifying and managing extensions.  
 
-Retained essential and trusted extensions like Google Docs Offline and Adblock Plus.
+★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
+                🧠 CONCLUSION
+★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
 
-Restarted Browser and Tested Performance:
-
-Restarted Chrome after the removal process.
-
-Browser loading speed and stability improved.
-
-No random redirects or pop-up ads noticed after cleanup.
-
-Researched About Malicious Extensions:
-
-Learned that malicious extensions can:
-
-Track browsing activity and steal login credentials.
-
-Redirect users to unsafe websites.
-
-Display unwanted ads or inject code into web pages.
-
-Documented Findings:
-
-Recorded all actions taken, extensions removed, and security improvements observed.
-
-List of Extensions Reviewed:
-
-Extension Name	                  Developer	Status	                 Remarks / Action Taken
-Google Docs Offline	Google LLC	      Safe                           Verified and retained
-FoxyProxy Standard	         Unknown/Third Party	Suspicious	                Removed
-Adblock Plus	               eyeo GmbH	Safe	Retained
-Grammarly for Chrome	       Grammarly Inc.	Safe	Retained
-
-Result / Outcome:
-✔ Browser performance improved after removing unnecessary extensions.
-✔ Increased understanding of how to verify extension authenticity.
-✔ Learned how malicious extensions can impact privacy and security.
-
-Conclusion:
-Through this task, I gained practical knowledge of managing browser extensions securely. Regularly checking and removing unused or suspicious add-ons ensures better protection against malware and data leaks. Maintaining only verified extensions contributes to a safer and smoother browsing experience.
+This task enhanced understanding of browser security management. 
+Regular monitoring and removal of suspicious add-ons protect users 
+from data leaks, malware, and online threats. 
+Maintaining only verified extensions ensures a safer, faster browsing experience.
